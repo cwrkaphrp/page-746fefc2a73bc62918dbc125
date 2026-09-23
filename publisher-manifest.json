@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "7d0f12a3e56bca35de55d3b4",
+  "owner": "cwrkaphrp",
+  "repo": "page-746fefc2a73bc62918dbc125",
+  "title": "LING",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "746fefc2a73bc62918dbc125",
+      "a": "LING",
+      "b": "2027最新官网",
+      "entity": "LING",
+      "brand": "LING",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "2140d3242309cfb3d23524eed514a0df17b632fc5ab27260d3398269918422d6",
+      "content": {
+        "primary_entity": "LING",
+        "keyword1": "LING",
+        "keyword2": "2027最新官网",
+        "content": {
+          "AI_DESCRIPTION": "，LING 提供基础版、旗舰版与团队版三档订阅，分别支持 3 台、5 台与 20 台设备同时在线，月付与年付均可选择。按客户端文档完成订阅导入后，即可在手机、电脑与路由器上使用。流量从每月 100GB 到 1000GB 逐级提升，旗舰版搭载 IPLC 专线并优化游戏加速，团队版配备 VIP 节点与专属客户经理。",
+          "AI_HERO_SUBTITLE": "多设备订阅，按需选择套餐",
+          "AI_HERO_INTRO": "LING 是面向多设备场景的海外加速器，提供基础版、旗舰版与团队版三档订阅方案。选择时先确认常用设备数量与每月流量需求，再参考订阅周期决定月付或年付，即可完成套餐匹配。",
+          "AI_VISUAL_TITLE": "LING 多设备加速订阅",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖 3 至 20 台设备",
+          "AI_HIGHLIGHT_2": "月付年付灵活切换",
+          "AI_HIGHLIGHT_3": "旗舰版搭载 IPLC 专线",
+          "AI_FEATURES_TITLE": "套餐与设备适配要点",
+          "AI_FEATURES_INTRO": "从设备数量、流量需求与订阅周期三个角度入手，选择更贴合的 LING 套餐。",
+          "AI_FEATURE_TITLE_1": "按设备数选档",
+          "AI_FEATURE_TEXT_1": "基础版支持 3 台设备，旗舰版 5 台，团队版 20 台。",
+          "AI_FEATURE_TITLE_2": "按流量定档",
+          "AI_FEATURE_TEXT_2": "每月 100GB、300GB 与 1000GB 三档流量对应不同套餐。",
+          "AI_FEATURE_TITLE_3": "年付更省",
+          "AI_FEATURE_TEXT_3": "基础版年付 ¥150，旗舰版 ¥350，团队版 ¥850。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLIENTS_INTRO": "不同系统对应不同客户端，安装后参照文档导入订阅信息。",
+          "AI_PLANS_TITLE": "三档套餐对比",
+          "AI_PLANS_INTRO": "基础版 ¥15/月、旗舰版 ¥35/月、团队版 ¥85/月，年付分别为 ¥150、¥350、¥850。旗舰版含 IPLC 专线与优先工单，团队版提供 VIP 高带宽节点与定制路由。",
+          "AI_GUIDE_TITLE": "三步开始使用",
+          "AI_GUIDE_INTRO": "先确认设备与流量需求，再对照套餐完成选择与配置。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TEXT_1": "根据在线设备数量与每月流量，在基础版、旗舰版、团队版之间确定一档。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "核对设备系统版本与客户端要求，确认所在网络环境可正常连接。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_STEP_TEXT_3": "依照客户端文档导入订阅信息，完成后即可在对应设备上使用。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_CLOSING_TITLE": "选好套餐，顺畅连接",
+          "AI_CLOSING_TEXT": "对照设备数量与流量需求，选定 LING 套餐并依客户端文档完成订阅配置。",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_QUESTION_1": "一个账号可以登录几台设备？",
+          "AI_FAQ_ANSWER_1": "基础版支持 3 台设备同时在线，旗舰版 5 台，团队版 20 台；超出数量可能导致部分设备掉线。",
+          "AI_FAQ_QUESTION_2": "年付比月付划算多少？",
+          "AI_FAQ_ANSWER_2": "以旗舰版为例，月付 ¥35，年付 ¥350，相当于节省两个月费用，适合长期稳定使用。",
+          "AI_FAQ_QUESTION_3": "流量用完后会怎样？",
+          "AI_FAQ_ANSWER_3": "当月流量耗尽后连接会暂停，次月自动重置；如需继续使用可升级套餐或等待新周期。",
+          "AI_FAQ_QUESTION_4": "IPLC 专线适合什么场景？",
+          "AI_FAQ_ANSWER_4": "IPLC 专线延迟更低、抖动更小，适合实时对战游戏、视频会议等对稳定性要求较高的场景。",
+          "AI_FAQ_QUESTION_5": "如何导入订阅到客户端？",
+          "AI_FAQ_ANSWER_5": "购买后在用户中心复制订阅链接，打开所选客户端粘贴并更新，即可看到节点列表并开始连接。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "gsoucloudjc.com",
+    "host": "gsoucloudjc.com"
+  },
+  "file_hashes": {
+    "index.html": "c088ea75f0e109778d9fffbc2fab1006cd64a652282d3bca9fdfa94e3c422124",
+    "sitemap.xml": "4a261048b99be8c6998e8d09e8138e4ce109f81936232750e58c46ebf021ee56",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "42ec18e09d50058c665585e3a2c99fd5a6a19b46cd20beb349d95a19c56e5644",
+    "robots.txt": "1040d9eed1dca87d32ec554f8440a118af40deb3b5a31f6d3f106720afd48d68",
+    "0284ca90b5f6334feed9830a68cf2e3d.txt": "ea222528843ba5b48283338cceb578fd11529e076f63ab327f8e626f282fd589"
+  },
+  "revision": "1e55d7f9140ce1aecba3b9867151d82097a704ef8a5c061ac1c674fe8f5405cc"
+}
